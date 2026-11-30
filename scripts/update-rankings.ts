@@ -186,7 +186,9 @@ async function main() {
     .sort((a, b) =>
       (b.thirdaryScore ?? 0) - (a.thirdaryScore ?? 0) ||
       a.losses - b.losses ||
-      (b.kos ?? 0) - (a.kos ?? 0)
+      (b.kos ?? 0) - (a.kos ?? 0) ||
+      (b.winsBySubmission ?? 0) - (a.winsBySubmission ?? 0) ||
+      (b.winsByDecision ?? 0) - (a.winsByDecision ?? 0)
     )
   // No fighter cap — BOXING_MIN_SCORE filter determines inclusion
   const thirdaryRanked: BoxerRecord[] = withPersistentRankChange(allThirdaryScored, previous.thirdary)
