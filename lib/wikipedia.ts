@@ -41,6 +41,12 @@ interface ParsedInfobox {
   losses: number | null
   draws: number | null
   no_contests: number | null
+  winsBySubmission: number | null
+  winsByDecision: number | null
+  lossesByKnockout: number | null
+  lossesBySubmission: number | null
+  lossesByDecision: number | null
+  lossesByDisqualification: number | null
   nationality: string
   weightClass: string
   image: string
@@ -172,6 +178,12 @@ function parseWikitextInfobox(wikitext: string): ParsedInfobox {
     losses: null,
     draws: null,
     no_contests: null,
+    winsBySubmission: null,
+    winsByDecision: null,
+    lossesByKnockout: null,
+    lossesBySubmission: null,
+    lossesByDecision: null,
+    lossesByDisqualification: null,
     nationality: '',
     weightClass: '',
     image: '',
@@ -239,6 +251,24 @@ function parseWikitextInfobox(wikitext: string): ParsedInfobox {
           } else if (key === 'ko' || key === 'win_by_ko' || key === 'box_kowin') {
             const n = parseInt(value, 10)
             if (!isNaN(n)) result.kos = n
+          } else if (key === 'box_subwin' || key === 'subwin' || key === 'submissions') {
+            const n = parseInt(value, 10)
+            if (!isNaN(n)) result.winsBySubmission = n
+          } else if (key === 'box_decwin' || key === 'decwin' || key === 'decisions') {
+            const n = parseInt(value, 10)
+            if (!isNaN(n)) result.winsByDecision = n
+          } else if (key === 'box_koloss' || key === 'ko_loss') {
+            const n = parseInt(value, 10)
+            if (!isNaN(n)) result.lossesByKnockout = n
+          } else if (key === 'box_subloss' || key === 'sub_loss') {
+            const n = parseInt(value, 10)
+            if (!isNaN(n)) result.lossesBySubmission = n
+          } else if (key === 'box_decloss' || key === 'dec_loss') {
+            const n = parseInt(value, 10)
+            if (!isNaN(n)) result.lossesByDecision = n
+          } else if (key === 'box_dqloss' || key === 'dq_loss') {
+            const n = parseInt(value, 10)
+            if (!isNaN(n)) result.lossesByDisqualification = n
           } else if (key === 'losses' || key === 'box_loss') {
             const n = parseInt(value, 10)
             if (!isNaN(n)) result.losses = n
@@ -355,6 +385,13 @@ export interface BoxerStats {
   total: number | null
   wins: number | null
   kos: number | null
+  winsBySubmission?: number
+  winsByDecision?: number
+  lossesByKnockout?: number
+  lossesBySubmission?: number
+  lossesByDecision?: number
+  lossesByDisqualification?: number
+  noContests?: number
   losses: number
   draws: number
   nationality: string
@@ -513,6 +550,13 @@ function processRecord(wikitext: string): BoxerStats | null {
     total,
     wins: infobox.wins,
     kos: infobox.kos ?? 0,
+    winsBySubmission: infobox.winsBySubmission ?? undefined,
+    winsByDecision: infobox.winsByDecision ?? undefined,
+    lossesByKnockout: infobox.lossesByKnockout ?? undefined,
+    lossesBySubmission: infobox.lossesBySubmission ?? undefined,
+    lossesByDecision: infobox.lossesByDecision ?? undefined,
+    lossesByDisqualification: infobox.lossesByDisqualification ?? undefined,
+    noContests,
     losses,
     draws,
     nationality: infobox.nationality,

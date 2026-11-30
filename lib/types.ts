@@ -5,8 +5,16 @@ export interface BoxerRecord {
   total: number
   wins: number
   kos: number
+  winsByKnockout?: number
+  winsBySubmission?: number
+  winsByDecision?: number
   losses: number
+  lossesByKnockout?: number
+  lossesBySubmission?: number
+  lossesByDecision?: number
+  lossesByDisqualification?: number
   draws: number
+  noContests?: number
   nationality: string
   wikipediaUrl: string
   lastUpdated: string
