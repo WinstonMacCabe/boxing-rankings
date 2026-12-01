@@ -248,25 +248,25 @@ function parseWikitextInfobox(wikitext: string): ParsedInfobox {
           } else if (key === 'wins' || key === 'box_win') {
             const n = parseInt(value, 10)
             if (!isNaN(n)) result.wins = n
-          } else if (key === 'ko' || key === 'win_by_ko' || key === 'box_kowin') {
+          } else if (key === 'ko' || key === 'win_by_ko' || key === 'box_kowin' || key === 'box_ko_win') {
             const n = parseInt(value, 10)
             if (!isNaN(n)) result.kos = n
-          } else if (key === 'box_subwin' || key === 'subwin' || key === 'submissions') {
+          } else if (key === 'box_subwin' || key === 'box_sub_win' || key === 'subwin' || key === 'sub_win' || key === 'submissions') {
             const n = parseInt(value, 10)
             if (!isNaN(n)) result.winsBySubmission = n
-          } else if (key === 'box_decwin' || key === 'decwin' || key === 'decisions') {
+          } else if (key === 'box_decwin' || key === 'box_dec_win' || key === 'decwin' || key === 'dec_win' || key === 'decisions') {
             const n = parseInt(value, 10)
             if (!isNaN(n)) result.winsByDecision = n
-          } else if (key === 'box_koloss' || key === 'ko_loss') {
+          } else if (key === 'box_koloss' || key === 'box_ko_loss' || key === 'ko_loss') {
             const n = parseInt(value, 10)
             if (!isNaN(n)) result.lossesByKnockout = n
-          } else if (key === 'box_subloss' || key === 'sub_loss') {
+          } else if (key === 'box_subloss' || key === 'box_sub_loss' || key === 'sub_loss') {
             const n = parseInt(value, 10)
             if (!isNaN(n)) result.lossesBySubmission = n
-          } else if (key === 'box_decloss' || key === 'dec_loss') {
+          } else if (key === 'box_decloss' || key === 'box_dec_loss' || key === 'dec_loss') {
             const n = parseInt(value, 10)
             if (!isNaN(n)) result.lossesByDecision = n
-          } else if (key === 'box_dqloss' || key === 'dq_loss') {
+          } else if (key === 'box_dqloss' || key === 'box_dq_loss' || key === 'dq_loss') {
             const n = parseInt(value, 10)
             if (!isNaN(n)) result.lossesByDisqualification = n
           } else if (key === 'losses' || key === 'box_loss') {
