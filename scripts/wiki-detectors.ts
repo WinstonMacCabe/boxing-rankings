@@ -128,6 +128,22 @@ async function fetchPageWikitext(title: string): Promise<string | null> {
   return null
 }
 
+const eventSearchCache = new Map<string, string[]>()
+async function searchWikipediaTitles(query: string): Promise<string[]> {
+  if (eventSearchCache.has(query)) return eventSearchCache.get(query)!
+  const p = new URLSearchParams({ action: 'query', list: 'search', srnamespace: '0', srlimit: '20', format: 'json', origin: '*', srsearch: query })
+  try {
+    const data = await wikiGate(async () => {
+      const res = await fetch(`${WIKI_API}?${p}`, { headers: { 'user-agent': WIKI_UA, accept: 'application/json' } })
+      if (!res.ok) throw new Error(`wiki HTTP ${res.status}`)
+      return await res.json() as { query?: { search?: { title?: string }[] } }
+    })
+    const titles = (data.query?.search ?? []).map(x => x.title).filter((x): x is string => !!x)
+    eventSearchCache.set(query, titles)
+    return titles
+  } catch { return [] }
+}
+
 // Fighter record passed from buildRoster: { name, clean, keyword } (plus sport-grouping via rankings.sports for mma)
 export interface WikiRosterFighter {
   name: string
@@ -883,6 +899,49 @@ export async function scheduledInPromotionEvents(
   return res
 }
 
+async function scheduledInBoxingEventPages(wikitext: string, fighter: WikiRosterFighter, ref: Date): Promise<WikiScheduledEntry[]> {
+  const indexTitles = [`${ref.getFullYear()} in boxing`, `${ref.getFullYear() + 1} in boxing`, 'List of boxing events']
+  const indexLinks: string[] = []
+  for (const indexTitle of indexTitles) {
+    const indexWiki = await fetchPageWikitext(indexTitle)
+    if (!indexWiki) continue
+    for (const m of indexWiki.matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)) {
+      const title = m[1]!.trim()
+      if (/boxing|fight|championship|title|unification|card/i.test(title)) indexLinks.push(title)
+    }
+  }
+  const linkedTitles = [...wikitext.matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)]
+    .map(m => m[1]!.trim())
+    .filter(t => /boxing|fight|championship|title|unification|bout|card/i.test(t))
+  const searchedTitles = (await Promise.all([
+    searchWikipediaTitles(`boxing ${ref.getFullYear()}`),
+    searchWikipediaTitles(`boxing ${ref.getFullYear() + 1}`),
+    searchWikipediaTitles(`boxing fight card ${ref.getFullYear()}`),
+  ])).flat()
+  const titles = [...indexLinks, ...linkedTitles, ...searchedTitles].filter((t, i, all) => all.indexOf(t) === i)
+    .filter(t => /boxing|fight|championship|title|unification/i.test(t))
+  const out: WikiScheduledEntry[] = []
+  for (const title of titles.slice(0, 30)) {
+    const page = await fetchPageWikitext(title)
+    if (!page) continue
+    const low = page.toLowerCase()
+    if (!low.includes(fighter.clean.toLowerCase())) continue
+    const dateToken = findDateToken(page, ref)
+    const date = dateToken ? extractWikiDate(dateToken, ref) : null
+    if (!date || date.granularity !== 'day') continue
+    const at = page.toLowerCase().indexOf(fighter.clean.toLowerCase())
+    if (at < 0) continue
+    const context = page.slice(at, at + 240)
+    if (!/\b(?:vs\.?|versus|against|bout|fight)\b/i.test(context)) continue
+    const links = [...context.matchAll(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g)]
+    const opponent = links.map(m => stripWikiMarkup(m[1]!).trim()).find(x => looksLikeOpponent(x, fighter.clean))
+    if (!opponent) continue
+    const dateStr = `${date.year}-${String(date.month + 1).padStart(2, '0')}-${String(date.day).padStart(2, '0')}`
+    out.push({ boxerName: fighter.name, sport: fighter.keyword, headline: `${fighter.name} vs ${opponent} on ${title}`, url: `https://en.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`, source: `Wikipedia (boxing event page: ${title})`, publishedAt: new Date().toISOString(), date: dateStr, granularity: 'day', matchup: `${fighter.name} vs ${opponent}`, opponent, confidence: 'high', detectedAt: new Date().toISOString() })
+  }
+  return out
+}
+
 // ---------- orchestrator: one fetch of the fighter's own page, run all three ----------
 /**
  * Fetches the fighter's Wikipedia page ONCE and runs every detector that keys off
@@ -911,6 +970,8 @@ export async function scanFighterFromWikipedia(
   if (mmaOnly) {
     const promo = await scheduledInPromotionEvents(wikitext, fighter, ref, { mmaOnly: true })
     out.push(...promo.entries)
+  } else {
+    out.push(...await scheduledInBoxingEventPages(wikitext, fighter, ref))
   }
 
   // Dedupe wiki rows within a single fighter by date (prose/record win over the
