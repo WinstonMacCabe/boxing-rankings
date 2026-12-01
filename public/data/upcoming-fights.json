@@ -64,18 +64,6 @@
       "detectedAt": "2026-12-01T00:30:38.351Z"
     },
     {
-      "boxerName": "Oleksandr Usyk",
-      "sport": "boxing",
-      "headline": "Usyk made a fourth and final defense against unknown Cuban boxer Pedro Rodriguez in a scheduled 12-round fight on 12 December at the Sport Palace.",
-      "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-01T00:30:00.126Z",
-      "date": "2026-12-12",
-      "granularity": "day",
-      "confidence": "low",
-      "detectedAt": "2026-12-01T00:30:00.126Z"
-    },
-    {
       "boxerName": "Dmitry Bivol",
       "sport": "boxing",
       "headline": "On 12 October, it was announced that Bivol would defend his unified IBF, WBO, WBA and Ring light heavyweight titles against Smith on 12 December in Yekaterinburg, Russia.",
@@ -102,30 +90,6 @@
       "opponent": "Paro",
       "confidence": "high",
       "detectedAt": "2026-12-01T00:29:49.261Z"
-    },
-    {
-      "boxerName": "Billy Joe Saunders",
-      "sport": "boxing",
-      "headline": "The fight was subsequently rescheduled for 19 December.",
-      "url": "https://en.wikipedia.org/wiki/Billy_Joe_Saunders",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-01T00:29:55.570Z",
-      "date": "2026-12-19",
-      "granularity": "day",
-      "confidence": "low",
-      "detectedAt": "2026-12-01T00:29:55.570Z"
-    },
-    {
-      "boxerName": "Gennady Golovkin",
-      "sport": "boxing",
-      "headline": "HBO officially announced the fight on 22 December, being billed as \"Middleweight Madness\".",
-      "url": "https://en.wikipedia.org/wiki/Gennady_Golovkin",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-01T00:30:18.700Z",
-      "date": "2026-12-22",
-      "granularity": "day",
-      "confidence": "low",
-      "detectedAt": "2026-12-01T00:30:18.700Z"
     },
     {
       "boxerName": "Naoya Inoue",
