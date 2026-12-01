@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T00:30:15.756Z",
+  "lastUpdated": "2026-12-01T00:29:39.386Z",
   "fights": [
     {
       "boxerName": "Dmitry Bivol",
@@ -43,13 +43,13 @@
       "headline": "On October 22, the three-belt unification fight between Benavidez and Cieślak was announced to take place the Desert Diamond Arena in Glendale, Arizona, on December 5, 2026.",
       "url": "https://en.wikipedia.org/wiki/David_Benavidez",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-30T00:30:20.042Z",
+      "publishedAt": "2026-12-01T00:29:50.655Z",
       "date": "2026-12-05",
       "granularity": "day",
       "matchup": "David Benavidez vs Cieślak",
       "opponent": "Cieślak",
       "confidence": "high",
-      "detectedAt": "2026-11-30T00:30:20.042Z"
+      "detectedAt": "2026-12-01T00:29:50.655Z"
     },
     {
       "boxerName": "Tyson Fury",
@@ -57,11 +57,23 @@
       "headline": "On 24 September 2026, it was announced Fury and Joshua would face off on 11 December at Principality Stadium in Cardiff, Wales, and that the WBA (Super) heavyweight title would be on the line, meaning",
       "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-30T00:30:44.921Z",
+      "publishedAt": "2026-12-01T00:30:38.351Z",
       "date": "2026-12-11",
       "granularity": "day",
       "confidence": "low",
-      "detectedAt": "2026-11-30T00:30:44.921Z"
+      "detectedAt": "2026-12-01T00:30:38.351Z"
+    },
+    {
+      "boxerName": "Oleksandr Usyk",
+      "sport": "boxing",
+      "headline": "Usyk made a fourth and final defense against unknown Cuban boxer Pedro Rodriguez in a scheduled 12-round fight on 12 December at the Sport Palace.",
+      "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk",
+      "source": "Wikipedia (fighter page prose)",
+      "publishedAt": "2026-12-01T00:30:00.126Z",
+      "date": "2026-12-12",
+      "granularity": "day",
+      "confidence": "low",
+      "detectedAt": "2026-12-01T00:30:00.126Z"
     },
     {
       "boxerName": "Dmitry Bivol",
@@ -69,13 +81,51 @@
       "headline": "On 12 October, it was announced that Bivol would defend his unified IBF, WBO, WBA and Ring light heavyweight titles against Smith on 12 December in Yekaterinburg, Russia.",
       "url": "https://en.wikipedia.org/wiki/Dmitry_Bivol",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-11-30T00:30:25.301Z",
+      "publishedAt": "2026-12-01T00:30:01.909Z",
       "date": "2026-12-12",
       "granularity": "day",
       "matchup": "Dmitry Bivol vs Smith",
       "opponent": "Smith",
       "confidence": "high",
-      "detectedAt": "2026-11-30T00:30:25.301Z"
+      "detectedAt": "2026-12-01T00:30:01.909Z"
+    },
+    {
+      "boxerName": "Devin Haney",
+      "sport": "boxing",
+      "headline": "On November 5, the unification fight between Haney and Paro was officially announced, to take place at the Chase Center in San Francisco on December 19, streaming exclusively on DAZN.",
+      "url": "https://en.wikipedia.org/wiki/Devin_Haney",
+      "source": "Wikipedia (fighter page prose)",
+      "publishedAt": "2026-12-01T00:29:49.261Z",
+      "date": "2026-12-19",
+      "granularity": "day",
+      "matchup": "Devin Haney vs Paro",
+      "opponent": "Paro",
+      "confidence": "high",
+      "detectedAt": "2026-12-01T00:29:49.261Z"
+    },
+    {
+      "boxerName": "Billy Joe Saunders",
+      "sport": "boxing",
+      "headline": "The fight was subsequently rescheduled for 19 December.",
+      "url": "https://en.wikipedia.org/wiki/Billy_Joe_Saunders",
+      "source": "Wikipedia (fighter page prose)",
+      "publishedAt": "2026-12-01T00:29:55.570Z",
+      "date": "2026-12-19",
+      "granularity": "day",
+      "confidence": "low",
+      "detectedAt": "2026-12-01T00:29:55.570Z"
+    },
+    {
+      "boxerName": "Gennady Golovkin",
+      "sport": "boxing",
+      "headline": "HBO officially announced the fight on 22 December, being billed as \"Middleweight Madness\".",
+      "url": "https://en.wikipedia.org/wiki/Gennady_Golovkin",
+      "source": "Wikipedia (fighter page prose)",
+      "publishedAt": "2026-12-01T00:30:18.700Z",
+      "date": "2026-12-22",
+      "granularity": "day",
+      "confidence": "low",
+      "detectedAt": "2026-12-01T00:30:18.700Z"
     },
     {
       "boxerName": "Naoya Inoue",
