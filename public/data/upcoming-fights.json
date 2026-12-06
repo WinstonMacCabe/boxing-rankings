@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T00:29:37.110Z",
+  "lastUpdated": "2026-12-06T00:31:04.553Z",
   "fights": [
     {
       "boxerName": "Dmitry Bivol",
@@ -57,11 +57,11 @@
       "headline": "On 24 September 2026, it was announced Fury and Joshua would face off on 11 December at Principality Stadium in Cardiff, Wales, and that the WBA (Super) heavyweight title would be on the line, meaning",
       "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-05T00:30:34.977Z",
+      "publishedAt": "2026-12-06T00:32:05.498Z",
       "date": "2026-12-11",
       "granularity": "day",
       "confidence": "low",
-      "detectedAt": "2026-12-05T00:30:34.977Z"
+      "detectedAt": "2026-12-06T00:32:05.498Z"
     },
     {
       "boxerName": "Dmitry Bivol",
@@ -69,13 +69,13 @@
       "headline": "On 12 October, it was announced that Bivol would defend his unified IBF, WBO, WBA and Ring light heavyweight titles against Smith on 12 December in Yekaterinburg, Russia.",
       "url": "https://en.wikipedia.org/wiki/Dmitry_Bivol",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-05T00:29:59.231Z",
+      "publishedAt": "2026-12-06T00:31:27.213Z",
       "date": "2026-12-12",
       "granularity": "day",
       "matchup": "Dmitry Bivol vs Smith",
       "opponent": "Smith",
       "confidence": "high",
-      "detectedAt": "2026-12-05T00:29:59.231Z"
+      "detectedAt": "2026-12-06T00:31:27.213Z"
     },
     {
       "boxerName": "Devin Haney",
@@ -83,13 +83,13 @@
       "headline": "On November 5, the unification fight between Haney and Paro was officially announced, to take place at the Chase Center in San Francisco on December 19, streaming exclusively on DAZN.",
       "url": "https://en.wikipedia.org/wiki/Devin_Haney",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-05T00:29:46.990Z",
+      "publishedAt": "2026-12-06T00:31:14.577Z",
       "date": "2026-12-19",
       "granularity": "day",
       "matchup": "Devin Haney vs Paro",
       "opponent": "Paro",
       "confidence": "high",
-      "detectedAt": "2026-12-05T00:29:46.990Z"
+      "detectedAt": "2026-12-06T00:31:14.577Z"
     },
     {
       "boxerName": "Naoya Inoue",
