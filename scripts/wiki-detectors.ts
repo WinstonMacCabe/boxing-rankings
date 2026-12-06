@@ -128,6 +128,17 @@ async function fetchPageWikitext(title: string): Promise<string | null> {
   return null
 }
 
+function wikiTitleFromUrl(url?: string | null): string | null {
+  if (!url) return null
+  const raw = url.split('/wiki/')[1]
+  if (!raw) return null
+  try {
+    return decodeURIComponent(raw).replace(/_/g, ' ')
+  } catch {
+    return raw.replace(/_/g, ' ')
+  }
+}
+
 const eventSearchCache = new Map<string, string[]>()
 async function searchWikipediaTitles(query: string): Promise<string[]> {
   if (eventSearchCache.has(query)) return eventSearchCache.get(query)!
@@ -149,6 +160,7 @@ export interface WikiRosterFighter {
   name: string
   clean: string
   keyword: string
+  wikipediaUrl?: string
 }
 
 // Entry mirroring update-news.ts's ScheduledEntry shape for wiki-only rows.
@@ -957,7 +969,8 @@ export async function scanFighterFromWikipedia(
   ref: Date,
   { mmaOnly, pastDays = 0 }: { mmaOnly: boolean; pastDays?: number },
 ): Promise<WikiScheduledEntry[]> {
-  const title = fighter.clean ? fighter.clean.replace(/ /g, '_') : fighter.name.replace(/ /g, '_')
+  const title = wikiTitleFromUrl(fighter.wikipediaUrl)
+    ?? (fighter.name || fighter.clean).replace(/ /g, '_')
   const wikitext = await fetchPageWikitext(title)
   if (!wikitext) return []
 
