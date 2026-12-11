@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T00:30:07.009Z",
+  "lastUpdated": "2026-12-11T00:29:45.153Z",
   "fights": [
     {
       "boxerName": "David Benavidez",
@@ -33,13 +33,13 @@
       "headline": "On 12 October, it was announced that Bivol would defend his unified IBF, WBO, WBA and Ring light heavyweight titles against Smith on 12 December in Yekaterinburg, Russia.",
       "url": "https://en.wikipedia.org/wiki/Dmitry_Bivol",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-10T00:30:30.198Z",
+      "publishedAt": "2026-12-11T00:30:08.346Z",
       "date": "2026-12-12",
       "granularity": "day",
       "matchup": "Dmitry Bivol vs Smith",
       "opponent": "Smith",
       "confidence": "high",
-      "detectedAt": "2026-12-10T00:30:30.198Z"
+      "detectedAt": "2026-12-11T00:30:08.346Z"
     },
     {
       "boxerName": "Devin Haney",
@@ -47,13 +47,13 @@
       "headline": "On November 5, the unification fight between Haney and Paro was officially announced, to take place at the Chase Center in San Francisco on December 19, streaming exclusively on DAZN.",
       "url": "https://en.wikipedia.org/wiki/Devin_Haney",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-10T00:30:18.315Z",
+      "publishedAt": "2026-12-11T00:29:56.449Z",
       "date": "2026-12-19",
       "granularity": "day",
       "matchup": "Devin Haney vs Paro",
       "opponent": "Paro",
       "confidence": "high",
-      "detectedAt": "2026-12-10T00:30:18.315Z"
+      "detectedAt": "2026-12-11T00:29:56.449Z"
     },
     {
       "boxerName": "Naoya Inoue",
