@@ -9,7 +9,7 @@ const BATCH_SIZE = 50
 const BATCH_DELAY = 100
 
 // Minimum thirdary score (wins/losses, or wins if undefeated) for inclusion.
-const BOXING_MIN_SCORE = 17.84
+const BOXING_MIN_SCORE = 18.19
 
 function recordOf(f: { wins: number; losses: number; draws: number }): string {
   return `${f.wins}-${f.losses}-${f.draws}`
