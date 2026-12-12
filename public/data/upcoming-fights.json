@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T00:29:45.153Z",
+  "lastUpdated": "2026-12-12T00:29:37.240Z",
   "fights": [
     {
       "boxerName": "David Benavidez",
@@ -47,13 +47,13 @@
       "headline": "On November 5, the unification fight between Haney and Paro was officially announced, to take place at the Chase Center in San Francisco on December 19, streaming exclusively on DAZN.",
       "url": "https://en.wikipedia.org/wiki/Devin_Haney",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-11T00:29:56.449Z",
+      "publishedAt": "2026-12-12T00:29:48.510Z",
       "date": "2026-12-19",
       "granularity": "day",
       "matchup": "Devin Haney vs Paro",
       "opponent": "Paro",
       "confidence": "high",
-      "detectedAt": "2026-12-11T00:29:56.449Z"
+      "detectedAt": "2026-12-12T00:29:48.510Z"
     },
     {
       "boxerName": "Naoya Inoue",
