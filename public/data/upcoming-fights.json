@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T00:29:41.576Z",
+  "lastUpdated": "2026-12-18T00:29:47.653Z",
   "fights": [
     {
       "boxerName": "Tyson Fury",
@@ -33,13 +33,13 @@
       "headline": "On November 5, the unification fight between Haney and Paro was officially announced, to take place at the Chase Center in San Francisco on December 19, streaming exclusively on DAZN.",
       "url": "https://en.wikipedia.org/wiki/Devin_Haney",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-17T00:29:52.851Z",
+      "publishedAt": "2026-12-18T00:29:58.938Z",
       "date": "2026-12-19",
       "granularity": "day",
       "matchup": "Devin Haney vs Paro",
       "opponent": "Paro",
       "confidence": "high",
-      "detectedAt": "2026-12-17T00:29:52.851Z"
+      "detectedAt": "2026-12-18T00:29:58.938Z"
     },
     {
       "boxerName": "Naoya Inoue",
