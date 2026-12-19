@@ -1,18 +1,6 @@
 {
-  "lastUpdated": "2026-12-18T00:29:47.653Z",
+  "lastUpdated": "2026-12-19T00:31:25.451Z",
   "fights": [
-    {
-      "boxerName": "Tyson Fury",
-      "sport": "boxing",
-      "headline": "On 24 September 2026, it was announced Fury and Joshua would face off on 11 December at Principality Stadium in Cardiff, Wales, and that the WBA (Super) heavyweight title would be on the line, meaning",
-      "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-10T00:31:07.355Z",
-      "date": "2026-12-11",
-      "granularity": "day",
-      "confidence": "low",
-      "detectedAt": "2026-12-10T00:31:07.355Z"
-    },
     {
       "boxerName": "Dmitry Bivol",
       "sport": "boxing",
