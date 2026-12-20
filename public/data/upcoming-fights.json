@@ -1,20 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T00:31:25.451Z",
+  "lastUpdated": "2026-12-20T00:30:05.930Z",
   "fights": [
-    {
-      "boxerName": "Dmitry Bivol",
-      "sport": "boxing",
-      "headline": "On 12 October, it was announced that Bivol would defend his unified IBF, WBO, WBA and Ring light heavyweight titles against Smith on 12 December in Yekaterinburg, Russia.",
-      "url": "https://en.wikipedia.org/wiki/Dmitry_Bivol",
-      "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-11T00:30:08.346Z",
-      "date": "2026-12-12",
-      "granularity": "day",
-      "matchup": "Dmitry Bivol vs Smith",
-      "opponent": "Smith",
-      "confidence": "high",
-      "detectedAt": "2026-12-11T00:30:08.346Z"
-    },
     {
       "boxerName": "Devin Haney",
       "sport": "boxing",
