@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T00:29:38.847Z",
+  "lastUpdated": "2026-12-26T00:29:40.573Z",
   "fights": [
     {
       "boxerName": "Devin Haney",
@@ -33,11 +33,11 @@
       "headline": "The bout is scheduled to take place on 9 March 2027, at the Tokyo Dome in Tokyo, Japan.",
       "url": "https://en.wikipedia.org/wiki/Naoya_Inoue",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-25T00:29:50.131Z",
+      "publishedAt": "2026-12-26T00:29:51.872Z",
       "date": "2027-03-09",
       "granularity": "day",
       "confidence": "low",
-      "detectedAt": "2026-12-25T00:29:50.131Z"
+      "detectedAt": "2026-12-26T00:29:51.872Z"
     }
   ]
 }
