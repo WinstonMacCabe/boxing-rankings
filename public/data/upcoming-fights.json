@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T00:31:17.244Z",
+  "lastUpdated": "2026-12-28T00:29:43.163Z",
   "fights": [
     {
       "boxerName": "Naoya Inoue",
@@ -19,11 +19,11 @@
       "headline": "The bout is scheduled to take place on 9 March 2027, at the Tokyo Dome in Tokyo, Japan.",
       "url": "https://en.wikipedia.org/wiki/Naoya_Inoue",
       "source": "Wikipedia (fighter page prose)",
-      "publishedAt": "2026-12-27T00:31:28.706Z",
+      "publishedAt": "2026-12-28T00:29:54.467Z",
       "date": "2027-03-09",
       "granularity": "day",
       "confidence": "low",
-      "detectedAt": "2026-12-27T00:31:28.706Z"
+      "detectedAt": "2026-12-28T00:29:54.467Z"
     }
   ]
 }
